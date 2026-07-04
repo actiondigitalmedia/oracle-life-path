@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.db
+*.zip
+Vedic_kundali_1782703952_6a41e750859ff.pdf
+.~lock.*

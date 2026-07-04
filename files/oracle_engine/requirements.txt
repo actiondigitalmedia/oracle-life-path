@@ -1,0 +1,9 @@
+# --- calculation engine (free path) ---
+skyfield>=1.49          # MIT, astronomy / ephemeris
+skyfield-data>=5.0      # bundles de421.bsp so no external download is needed
+
+# --- interpretation layer ---
+anthropic>=0.40         # only needed to generate written readings
+
+# --- optional, for production time handling (local birth time -> UTC) ---
+# timezonefinder>=6.5   # derive timezone from birth lat/lon
