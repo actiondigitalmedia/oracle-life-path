@@ -5,8 +5,7 @@ function Home() {
     <div className="container">
       <h1>Welcome to Oracle Life Path</h1>
       <p style={{ marginBottom: '2rem', lineHeight: '1.8' }}>
-        Discover your spiritual profile through ancient wisdom systems. 
-        Get personalized readings for numerology, astrology, Human Design, and Ayurvedic dosha.
+        Discover your path
       </p>
       
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '1.5rem' }}>
