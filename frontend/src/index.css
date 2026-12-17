@@ -182,6 +182,12 @@ button:active {
   transform: translateY(0);
 }
 
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
 .reading-card {
   background: rgba(255, 255, 255, 0.05);
   border-radius: 12px;

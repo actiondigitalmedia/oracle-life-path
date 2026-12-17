@@ -562,8 +562,9 @@ function narrativeSnapshot(profileRow) {
 function presentReading(row) {
     if (!row) return { reading: null };
     const readingData = parseStoredJson(row.reading_data, {});
-    const interpretationStatus = readingData.interpretation_status
-        || (row.interpretation ? 'ready' : 'needs_key');
+    const interpretationStatus = row.interpretation
+        ? 'ready'
+        : (readingData.interpretation_status || 'needs_key');
     return {
         reading: {
             reading_date: row.reading_date,
@@ -575,6 +576,35 @@ function presentReading(row) {
 }
 
 let cardCatalogCache = null;
+
+const INTERPRET_LIMIT = 20;
+const INTERPRET_WINDOW_MS = 60 * 60 * 1000;
+const interpretWindows = new Map();
+
+function spreadKey(cards) {
+    return JSON.stringify([...cards].map((card) => ({
+        position: card.position,
+        name: String(card.name || '').trim(),
+        reversed: !!card.reversed
+    })).sort((a, b) => String(a.position).localeCompare(String(b.position))));
+}
+
+function sameSpread(stored, incoming) {
+    if (!Array.isArray(stored) || !Array.isArray(incoming)) return false;
+    return spreadKey(stored) === spreadKey(incoming);
+}
+
+function allowPaidInterpret(userId) {
+    const now = Date.now();
+    const recent = (interpretWindows.get(userId) || []).filter((stamp) => now - stamp < INTERPRET_WINDOW_MS);
+    if (recent.length >= INTERPRET_LIMIT) {
+        interpretWindows.set(userId, recent);
+        return false;
+    }
+    recent.push(now);
+    interpretWindows.set(userId, recent);
+    return true;
+}
 
 async function loadProfileForDaily(userId) {
     const profile = await db.query('SELECT * FROM user_profiles WHERE user_id = $1', [userId]);
@@ -678,6 +708,25 @@ app.post('/api/daily', async (req, res) => {
             });
         }
 
+        const existingRows = await db.query(
+            `SELECT reading_date, reading_data, interpretation
+             FROM daily_readings
+             WHERE user_id = $1 AND reading_date = $2 AND reading_type = $3`,
+            [userId, date, 'daily']
+        );
+        const existing = existingRows.rows[0];
+        const existingData = existing ? parseStoredJson(existing.reading_data, {}) : null;
+        if (existing && existing.interpretation && sameSpread(existingData.spread, req.body.cards)) {
+            return res.status(200).json(presentReading(existing));
+        }
+
+        if (process.env.ANTHROPIC_API_KEY && !allowPaidInterpret(userId)) {
+            return res.status(429).json({
+                error: 'rate_limited',
+                message: 'Too many readings in the last hour. Try again later.'
+            });
+        }
+
         const result = await callOracleCLI({
             command: 'daily_interpret',
             reading_date: date,
@@ -691,7 +740,7 @@ app.post('/api/daily', async (req, res) => {
              VALUES ($1, $2, $3, $4, $5)
              ON CONFLICT (user_id, reading_date, reading_type) DO UPDATE SET
                 reading_data = EXCLUDED.reading_data,
-                interpretation = EXCLUDED.interpretation
+                interpretation = COALESCE(EXCLUDED.interpretation, daily_readings.interpretation)
              RETURNING reading_date, reading_data, interpretation`,
             [
                 userId,

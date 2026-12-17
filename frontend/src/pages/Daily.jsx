@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 
 function localToday() {
@@ -29,6 +29,9 @@ function Daily() {
   const [error, setError] = useState('')
   const [loading, setLoading] = useState(true)
   const [saving, setSaving] = useState(false)
+  const [settledDate, setSettledDate] = useState('')
+  const dateRef = useRef(date)
+  dateRef.current = date
 
   useEffect(() => {
     if (!userId) {
@@ -52,12 +55,22 @@ function Daily() {
     if (!userId || positions.length === 0) return
 
     let cancelled = false
+    setSettledDate('')
+    setReading(null)
+    setError('')
+    setSlots(emptySlots(positions))
+
     fetch(`/api/daily/${userId}?date=${date}`)
-      .then((response) => response.json())
+      .then(async (response) => {
+        const data = await response.json().catch(() => ({}))
+        if (!response.ok) {
+          throw new Error(data.message || data.error || 'Could not load this day')
+        }
+        return data
+      })
       .then((data) => {
         if (cancelled) return
         const saved = data.reading
-        setReading(saved)
         const next = emptySlots(positions)
         const spread = saved && saved.reading_data && saved.reading_data.spread
         if (Array.isArray(spread)) {
@@ -68,8 +81,16 @@ function Daily() {
           }
         }
         setSlots(next)
+        setReading(saved)
+        setSettledDate(date)
       })
-      .catch(() => {})
+      .catch((err) => {
+        if (cancelled) return
+        setReading(null)
+        setSlots(emptySlots(positions))
+        setSettledDate('')
+        setError(err.message || 'Could not load this day')
+      })
     return () => {
       cancelled = true
     }
@@ -90,9 +111,20 @@ function Daily() {
     }))
   }
 
+  const selectDate = (nextDate) => {
+    if (nextDate === date) return
+    setDate(nextDate)
+    setReading(null)
+    setError('')
+    setSettledDate('')
+    setSlots(emptySlots(positions))
+  }
+
   const handleSubmit = async (event) => {
     event.preventDefault()
+    if (saving || settledDate !== date) return
     setError('')
+    const submittedDate = date
     const cards = positions
       .map((position) => ({
         position: position.id,
@@ -113,17 +145,19 @@ function Daily() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           userId,
-          date,
-          utc_offset_hours: offsetForDate(date),
+          date: submittedDate,
+          utc_offset_hours: offsetForDate(submittedDate),
           cards
         })
       })
       const data = await response.json()
+      if (dateRef.current !== submittedDate) return
       if (!response.ok) {
         setError(data.message || data.error || 'Could not save this reading')
         return
       }
       setReading(data.reading)
+      setSettledDate(submittedDate)
     } catch (err) {
       setError(err.message)
     } finally {
@@ -136,6 +170,7 @@ function Daily() {
 
   const sky = reading && reading.reading_data && reading.reading_data.day_sky
   const status = reading && reading.interpretation_status
+  const dayLocked = settledDate !== date
 
   return (
     <div className="container">
@@ -152,7 +187,7 @@ function Daily() {
             id="reading-date"
             type="date"
             value={date}
-            onChange={(event) => setDate(event.target.value)}
+            onChange={(event) => selectDate(event.target.value)}
             required
           />
         </div>
@@ -172,6 +207,7 @@ function Daily() {
                     onChange={(event) => updateSlot(position.id, { name: event.target.value })}
                     placeholder="Type the card you flipped"
                     autoComplete="off"
+                    disabled={dayLocked || saving}
                   />
                 </div>
                 <label className="check-line">
@@ -179,6 +215,7 @@ function Daily() {
                     type="checkbox"
                     checked={slot.reversed}
                     onChange={(event) => updateSlot(position.id, { reversed: event.target.checked })}
+                    disabled={dayLocked || saving}
                   />
                   Reversed
                 </label>
@@ -196,7 +233,8 @@ function Daily() {
             {error.toLowerCase().includes('profile') && <Link to="/profile">Go to your profile</Link>}
           </p>
         )}
-        <button type="submit" disabled={saving}>
+        {dayLocked && !error && <p className="lede">Loading this day...</p>}
+        <button type="submit" disabled={saving || dayLocked}>
           {saving ? 'Reading...' : 'Read this day'}
         </button>
       </form>
@@ -242,7 +280,7 @@ function Daily() {
           <ul className="history-list">
             {history.map((day) => (
               <li key={day.reading_date}>
-                <button type="button" className="button-quiet" onClick={() => setDate(day.reading_date)}>
+                <button type="button" className="button-quiet" onClick={() => selectDate(day.reading_date)}>
                   {day.reading_date}
                 </button>
                 <span>
