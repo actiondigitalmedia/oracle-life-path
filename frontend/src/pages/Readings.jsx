@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 
 function Readings() {
   const [readings, setReadings] = useState(null)
@@ -36,6 +36,10 @@ function Readings() {
   return (
     <div className="container">
       <h1>Your Spiritual Profile</h1>
+      <p className="lede">
+        <Link to="/daily">Enter today's cards</Link> for guidance from the deck you flip,
+        your profile, and this day's sky.
+      </p>
       
       {readings.numerology && (
         <div className="reading-card">

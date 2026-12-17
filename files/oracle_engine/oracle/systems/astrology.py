@@ -136,6 +136,19 @@ def _angle(a: float, b: float) -> float:
     return min(d, 360.0 - d)
 
 
+def aspect_between(lon_a: float, lon_b: float) -> tuple[str, float] | None:
+    """Major aspect between two ecliptic longitudes, or None.
+
+    Returns (kind, orb_degrees) using the same orbs as the natal chart.
+    """
+    sep = _angle(lon_a, lon_b)
+    for kind, (exact, orb) in _ASPECTS.items():
+        delta = abs(sep - exact)
+        if delta <= orb:
+            return kind, round(delta, 2)
+    return None
+
+
 def compute(positions: dict[str, BodyPosition]) -> NatalChart:
     placements = []
     for name, pos in positions.items():

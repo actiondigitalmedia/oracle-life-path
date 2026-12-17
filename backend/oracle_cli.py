@@ -16,6 +16,8 @@ sys.path.insert(0, str(oracle_engine_path))
 
 from oracle.profile import build_profile, BirthData
 from oracle.systems import doshas
+from oracle.daily import DailyError, card_catalog, preview
+from oracle.interpretation.synthesis import interpret_daily
 
 
 def main():
@@ -158,11 +160,36 @@ def main():
         elif command == "dosha_questions":
             # Get dosha questionnaire
             print(json.dumps(doshas.SAMPLE_QUESTIONS))
-            
+
+        elif command == "daily_cards":
+            print(json.dumps(card_catalog()))
+
+        elif command in ("daily_preview", "daily_interpret"):
+            profile = input_data.get("profile") or {}
+            packet = preview(
+                input_data["reading_date"],
+                input_data["utc_offset_hours"],
+                input_data.get("cards") or [],
+                profile,
+            )
+            if command == "daily_preview":
+                print(json.dumps(packet))
+            else:
+                written = interpret_daily(packet)
+                packet["interpretation_status"] = written["interpretation_status"]
+                print(json.dumps({
+                    "reading_data": packet,
+                    "interpretation": written["interpretation"],
+                    "interpretation_status": written["interpretation_status"],
+                }))
+
         else:
             print(json.dumps({"error": f"Unknown command: {command}"}), file=sys.stderr)
             sys.exit(1)
             
+    except DailyError as e:
+        print(json.dumps({"error": e.code, "message": e.message}), file=sys.stderr)
+        sys.exit(1)
     except Exception as e:
         print(json.dumps({"error": str(e)}), file=sys.stderr)
         sys.exit(1)
