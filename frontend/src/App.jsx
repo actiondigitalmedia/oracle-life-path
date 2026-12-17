@@ -4,6 +4,7 @@ import Register from './pages/Register'
 import Login from './pages/Login'
 import Profile from './pages/Profile'
 import Readings from './pages/Readings'
+import Daily from './pages/Daily'
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
             <Link to="/">Home</Link>
             <Link to="/register">Register</Link>
             <Link to="/login">Login</Link>
+            <Link to="/daily">Today</Link>
           </div>
         </nav>
         <main className="main-content">
@@ -26,6 +28,7 @@ function App() {
             <Route path="/login" element={<Login />} />
             <Route path="/profile" element={<Profile />} />
             <Route path="/readings" element={<Readings />} />
+            <Route path="/daily" element={<Daily />} />
           </Routes>
         </main>
       </div>

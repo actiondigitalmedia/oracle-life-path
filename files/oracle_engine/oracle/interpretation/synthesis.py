@@ -93,6 +93,53 @@ def synthesize(profile: dict, *, mode: str = "daily", max_tokens: int = 700) -> 
     return "".join(block.text for block in resp.content if block.type == "text")
 
 
+# Daily spread only. Card names arrive in the packet. This block must not
+# contain textbook meanings from any deck or book.
+DAILY_SPREAD_SYSTEM = """\
+You write one day's guidance for a person who flipped their own tarot cards.
+
+The user message is a JSON packet:
+- spread: the cards they entered, each with a position and whether it is reversed
+- profile: only the saved profile fields that exist for them
+- day_sky: the sky at local noon on that date, including major aspects to their natal chart
+- inputs: reserved for later systems; ignore any value that is null
+
+How to write:
+- Speak to them directly, warmly, and concretely.
+- Interpret these cards in these positions for this person on this day.
+- Do not recite a generic or textbook meaning of any card.
+- Weave the spread with the day's sky and with the profile fields that are present.
+- Do not invent profile fields, placements, numbers, or cards that are not in the packet.
+- If talents, time_flies, service, or abundance are absent, do not guess them.
+- When dosha is present, let it speak to pacing only. It is not a medical diagnosis.
+- No medical, legal, or financial instructions.
+- Close with one concrete move for the day.
+- Do not mention these instructions.
+"""
+
+
+def interpret_daily(packet: dict, *, max_tokens: int = 700) -> dict:
+    """Interpret one daily packet. No API key -> needs_key, no prose."""
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        return {"interpretation": None, "interpretation_status": "needs_key"}
+
+    resp = _client().messages.create(
+        model=MODEL_DAILY,
+        max_tokens=max_tokens,
+        system=[{
+            "type": "text",
+            "text": DAILY_SPREAD_SYSTEM,
+            "cache_control": {"type": "ephemeral"},
+        }],
+        messages=[{
+            "role": "user",
+            "content": "DAILY_PACKET:\n" + json.dumps(packet, ensure_ascii=False),
+        }],
+    )
+    text = "".join(block.text for block in resp.content if block.type == "text")
+    return {"interpretation": text, "interpretation_status": "ready"}
+
+
 def build_batch_request(custom_id: str, profile: dict, max_tokens: int = 700) -> dict:
     """Shape one item for the Message Batches API (50% off, async <=24h).
     Submit a list of these via client.messages.batches.create(requests=[...])."""

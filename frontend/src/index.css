@@ -199,3 +199,71 @@ button:active {
   color: #e8e8e8;
   line-height: 1.6;
 }
+
+.lede {
+  margin-bottom: 1.25rem;
+  line-height: 1.6;
+}
+
+.lede a {
+  color: #e94560;
+}
+
+.daily-slots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.check-line {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.check-line input {
+  width: auto;
+}
+
+.inline-error {
+  color: #ffb4c0;
+  margin: 0.5rem 0 1rem;
+}
+
+.needs-key {
+  margin-top: 1rem;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  border: 1px solid rgba(233, 69, 96, 0.45);
+  background: rgba(233, 69, 96, 0.08);
+}
+
+.guidance {
+  white-space: pre-wrap;
+}
+
+.transit-list {
+  margin: 0.75rem 0 0 1.1rem;
+}
+
+.history-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.history-list li {
+  display: flex;
+  gap: 0.75rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+.button-quiet {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #e8e8e8;
+  padding: 0.4rem 0.8rem;
+}
