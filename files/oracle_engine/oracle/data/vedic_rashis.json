@@ -1,0 +1,125 @@
+{
+  "count": 12,
+  "rashis": [
+    {
+      "n": 1,
+      "sanskrit": "Mesha",
+      "english": "Aries",
+      "lord": "Mars",
+      "element": "Fire",
+      "quality": "Movable",
+      "symbol": "Ram",
+      "interpretation": "Dynamic, pioneering, courageous. Mars-ruled fire sign brings initiative and leadership. Quick to act, competitive spirit, natural warrior energy."
+    },
+    {
+      "n": 2,
+      "sanskrit": "Vrishabha",
+      "english": "Taurus",
+      "lord": "Venus",
+      "element": "Earth",
+      "quality": "Fixed",
+      "symbol": "Bull",
+      "interpretation": "Stable, sensual, persistent. Venus-ruled earth sign values comfort, beauty, and material security. Patient but stubborn, appreciates life's pleasures."
+    },
+    {
+      "n": 3,
+      "sanskrit": "Mithuna",
+      "english": "Gemini",
+      "lord": "Mercury",
+      "element": "Air",
+      "quality": "Dual",
+      "symbol": "Twins",
+      "interpretation": "Curious, communicative, adaptable. Mercury-ruled air sign excels in learning and sharing information. Versatile mind, social nature, dual perspectives."
+    },
+    {
+      "n": 4,
+      "sanskrit": "Karka",
+      "english": "Cancer",
+      "lord": "Moon",
+      "element": "Water",
+      "quality": "Movable",
+      "symbol": "Crab",
+      "interpretation": "Nurturing, emotional, protective. Moon-ruled water sign deeply connected to home and family. Intuitive, caring, guards the heart with a hard shell."
+    },
+    {
+      "n": 5,
+      "sanskrit": "Simha",
+      "english": "Leo",
+      "lord": "Sun",
+      "element": "Fire",
+      "quality": "Fixed",
+      "symbol": "Lion",
+      "interpretation": "Regal, creative, confident. Sun-ruled fire sign radiates warmth and commands attention. Natural leader, generous spirit, needs recognition."
+    },
+    {
+      "n": 6,
+      "sanskrit": "Kanya",
+      "english": "Virgo",
+      "lord": "Mercury",
+      "element": "Earth",
+      "quality": "Dual",
+      "symbol": "Maiden",
+      "interpretation": "Analytical, practical, service-oriented. Mercury-ruled earth sign seeks perfection and utility. Detail-focused, health-conscious, helpful nature."
+    },
+    {
+      "n": 7,
+      "sanskrit": "Tula",
+      "english": "Libra",
+      "lord": "Venus",
+      "element": "Air",
+      "quality": "Movable",
+      "symbol": "Scales",
+      "interpretation": "Harmonious, diplomatic, aesthetic. Venus-ruled air sign seeks balance and partnership. Values fairness, beauty, and refined relationships."
+    },
+    {
+      "n": 8,
+      "sanskrit": "Vrishchika",
+      "english": "Scorpio",
+      "lord": "Mars",
+      "element": "Water",
+      "quality": "Fixed",
+      "symbol": "Scorpion",
+      "interpretation": "Intense, transformative, penetrating. Mars-ruled water sign probes life's depths. Powerful emotions, investigative mind, capacity for profound rebirth."
+    },
+    {
+      "n": 9,
+      "sanskrit": "Dhanu",
+      "english": "Sagittarius",
+      "lord": "Jupiter",
+      "element": "Fire",
+      "quality": "Dual",
+      "symbol": "Archer",
+      "interpretation": "Philosophical, adventurous, expansive. Jupiter-ruled fire sign seeks truth and meaning. Optimistic worldview, loves travel and higher learning."
+    },
+    {
+      "n": 10,
+      "sanskrit": "Makara",
+      "english": "Capricorn",
+      "lord": "Saturn",
+      "element": "Earth",
+      "quality": "Movable",
+      "symbol": "Crocodile / Sea-goat",
+      "interpretation": "Ambitious, disciplined, pragmatic. Saturn-ruled earth sign builds lasting structures. Patient climb to achievement, responsible, respects tradition."
+    },
+    {
+      "n": 11,
+      "sanskrit": "Kumbha",
+      "english": "Aquarius",
+      "lord": "Saturn",
+      "element": "Air",
+      "quality": "Fixed",
+      "symbol": "Water-bearer",
+      "interpretation": "Innovative, humanitarian, detached. Saturn-ruled air sign thinks of the collective. Progressive ideals, independent spirit, unconventional wisdom."
+    },
+    {
+      "n": 12,
+      "sanskrit": "Meena",
+      "english": "Pisces",
+      "lord": "Jupiter",
+      "element": "Water",
+      "quality": "Dual",
+      "symbol": "Fishes",
+      "interpretation": "Intuitive, compassionate, transcendent. Jupiter-ruled water sign dissolves boundaries. Artistic sensitivity, spiritual depth, universal empathy."
+    }
+  ]
+}

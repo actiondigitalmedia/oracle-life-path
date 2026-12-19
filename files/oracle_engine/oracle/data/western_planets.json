@@ -1,0 +1,55 @@
+{
+  "planets": [
+    {
+      "name": "Sun",
+      "type": "Luminary",
+      "interpretation": "Core identity and ego. Represents your essential self, vitality, and life purpose. The Sun shows how you shine and express your individuality."
+    },
+    {
+      "name": "Moon",
+      "type": "Luminary",
+      "interpretation": "Emotional nature and instincts. Represents your inner world, feelings, and needs. The Moon shows how you nurture yourself and respond to life emotionally."
+    },
+    {
+      "name": "Mercury",
+      "type": "Personal",
+      "interpretation": "Mind and communication. Represents how you think, learn, and express ideas. Mercury shows your mental style and how you process information."
+    },
+    {
+      "name": "Venus",
+      "type": "Personal",
+      "interpretation": "Love and values. Represents what you find beautiful, pleasurable, and worthy. Venus shows how you attract and relate in partnerships."
+    },
+    {
+      "name": "Mars",
+      "type": "Personal",
+      "interpretation": "Action and desire. Represents your drive, ambition, and how you assert yourself. Mars shows how you pursue goals and express anger."
+    },
+    {
+      "name": "Jupiter",
+      "type": "Social",
+      "interpretation": "Growth and expansion. Represents your beliefs, wisdom, and where you seek meaning. Jupiter shows how you grow and where you find luck."
+    },
+    {
+      "name": "Saturn",
+      "type": "Social",
+      "interpretation": "Structure and discipline. Represents your responsibilities, limitations, and lessons. Saturn shows where you must work hard and mature."
+    },
+    {
+      "name": "Uranus",
+      "type": "Transpersonal",
+      "interpretation": "Revolution and awakening. Represents sudden change, innovation, and freedom. Uranus shows where you break from convention and seek liberation."
+    },
+    {
+      "name": "Neptune",
+      "type": "Transpersonal",
+      "interpretation": "Dreams and transcendence. Represents imagination, spirituality, and dissolution. Neptune shows where you seek the ideal and may experience confusion."
+    },
+    {
+      "name": "Pluto",
+      "type": "Transpersonal",
+      "interpretation": "Transformation and power. Represents death/rebirth, intensity, and deep change. Pluto shows where you face your shadows and regenerate."
+    }
+  ],
+  "planet_in_sign_template": "{planet} in {sign}: The {planet_quality} of {planet} expresses through {sign}'s {sign_quality} nature. {specific_blend}"
+}

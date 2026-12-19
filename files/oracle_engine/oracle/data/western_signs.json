@@ -1,0 +1,104 @@
+{
+  "count": 12,
+  "signs": [
+    {
+      "name": "Aries",
+      "symbol": "Ram",
+      "element": "Fire",
+      "modality": "Cardinal",
+      "ruler": "Mars",
+      "interpretation": "The pioneer of the zodiac. Bold, direct, and action-oriented. Natural leaders who initiate new beginnings. Courageous but can be impulsive. Thrives on challenge and competition."
+    },
+    {
+      "name": "Taurus",
+      "symbol": "Bull",
+      "element": "Earth",
+      "modality": "Fixed",
+      "ruler": "Venus",
+      "interpretation": "The builder of the zodiac. Patient, reliable, and sensual. Values stability, comfort, and material security. Persistent but can be stubborn. Appreciates beauty and life's pleasures."
+    },
+    {
+      "name": "Gemini",
+      "symbol": "Twins",
+      "element": "Air",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "interpretation": "The communicator of the zodiac. Curious, witty, and adaptable. Excels at gathering and sharing information. Versatile but can be scattered. Natural networker and storyteller."
+    },
+    {
+      "name": "Cancer",
+      "symbol": "Crab",
+      "element": "Water",
+      "modality": "Cardinal",
+      "ruler": "Moon",
+      "interpretation": "The nurturer of the zodiac. Intuitive, protective, and emotionally deep. Creates home and family bonds. Caring but can be moody. Strong connection to roots and memory."
+    },
+    {
+      "name": "Leo",
+      "symbol": "Lion",
+      "element": "Fire",
+      "modality": "Fixed",
+      "ruler": "Sun",
+      "interpretation": "The performer of the zodiac. Creative, generous, and confident. Natural ability to inspire and lead. Warm-hearted but needs recognition. Radiates joy and enthusiasm."
+    },
+    {
+      "name": "Virgo",
+      "symbol": "Maiden",
+      "element": "Earth",
+      "modality": "Mutable",
+      "ruler": "Mercury",
+      "interpretation": "The analyst of the zodiac. Practical, helpful, and detail-oriented. Seeks to improve and perfect. Dedicated but can be critical. Skilled at service and health matters."
+    },
+    {
+      "name": "Libra",
+      "symbol": "Scales",
+      "element": "Air",
+      "modality": "Cardinal",
+      "ruler": "Venus",
+      "interpretation": "The diplomat of the zodiac. Harmonious, fair, and relationship-focused. Seeks balance and beauty in all things. Gracious but can be indecisive. Natural mediator and partner."
+    },
+    {
+      "name": "Scorpio",
+      "symbol": "Scorpion",
+      "element": "Water",
+      "modality": "Fixed",
+      "ruler": "Pluto",
+      "traditional_ruler": "Mars",
+      "interpretation": "The transformer of the zodiac. Intense, perceptive, and powerful. Seeks truth beneath the surface. Passionate but can be secretive. Capacity for profound healing and rebirth."
+    },
+    {
+      "name": "Sagittarius",
+      "symbol": "Archer",
+      "element": "Fire",
+      "modality": "Mutable",
+      "ruler": "Jupiter",
+      "interpretation": "The philosopher of the zodiac. Optimistic, adventurous, and truth-seeking. Loves travel and higher learning. Expansive but can be restless. Inspires through vision and enthusiasm."
+    },
+    {
+      "name": "Capricorn",
+      "symbol": "Sea-Goat",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "ruler": "Saturn",
+      "interpretation": "The achiever of the zodiac. Ambitious, disciplined, and responsible. Builds lasting structures and success. Patient but can be cold. Respects tradition and mastery."
+    },
+    {
+      "name": "Aquarius",
+      "symbol": "Water-Bearer",
+      "element": "Air",
+      "modality": "Fixed",
+      "ruler": "Uranus",
+      "traditional_ruler": "Saturn",
+      "interpretation": "The innovator of the zodiac. Progressive, independent, and humanitarian. Thinks of the collective future. Original but can be detached. Champions freedom and unconventional ideas."
+    },
+    {
+      "name": "Pisces",
+      "symbol": "Fish",
+      "element": "Water",
+      "modality": "Mutable",
+      "ruler": "Neptune",
+      "traditional_ruler": "Jupiter",
+      "interpretation": "The mystic of the zodiac. Intuitive, compassionate, and imaginative. Dissolves boundaries between self and other. Spiritual but can be escapist. Deep well of creativity and empathy."
+    }
+  ]
+}

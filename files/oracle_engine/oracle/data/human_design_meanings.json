@@ -1,0 +1,90 @@
+{
+  "types": {
+    "Generator": {
+      "description": "The life force of the planet. Generators have consistent access to sacral energy and are here to respond to life rather than initiate.",
+      "strategy": "Wait to respond",
+      "signature": "Satisfaction",
+      "not_self": "Frustration",
+      "interpretation": "As a Generator, you have sustainable life force energy. Your strategy is to wait for something in your environment to respond to before taking action. When you respond to what lights you up, you experience deep satisfaction. Initiating without response leads to frustration. Trust your sacral sounds and body responses."
+    },
+    "Manifesting Generator": {
+      "description": "Multi-passionate generators who can skip steps and do multiple things at once. Combine the initiating energy of Manifestors with Generator response.",
+      "strategy": "Wait to respond, then inform",
+      "signature": "Satisfaction",
+      "not_self": "Frustration and Anger",
+      "interpretation": "As a Manifesting Generator, you have fast-moving, multi-tasking energy. Wait for something to respond to, then inform others before acting. You may change direction frequently—this is correct for you. When honoring your response, you experience satisfaction. Skipping your response leads to frustration."
+    },
+    "Projector": {
+      "description": "The guides and advisors of humanity. Projectors see others deeply and are here to guide energy rather than generate it.",
+      "strategy": "Wait for the invitation",
+      "signature": "Success",
+      "not_self": "Bitterness",
+      "interpretation": "As a Projector, you see and understand others with penetrating awareness. Your strategy is to wait for recognition and invitation before sharing your guidance. When invited, you experience success. Pushing your insights uninvited leads to bitterness. Rest is essential; you're not designed for sustained work."
+    },
+    "Manifestor": {
+      "description": "The initiators and catalysts. Manifestors have the energy to start things and create impact, designed to act independently.",
+      "strategy": "Inform before acting",
+      "signature": "Peace",
+      "not_self": "Anger",
+      "interpretation": "As a Manifestor, you have the energy to initiate and create impact. Your strategy is to inform others before you act—not asking permission, but letting people know. This reduces resistance and brings peace. Acting without informing creates anger in yourself and others. You need alone time to process your creative urges."
+    },
+    "Reflector": {
+      "description": "The rarest type, with no defined centers. Reflectors are the mirrors of society, deeply connected to the lunar cycle.",
+      "strategy": "Wait a lunar cycle",
+      "signature": "Surprise",
+      "not_self": "Disappointment",
+      "interpretation": "As a Reflector, you have complete openness and reflect the health of your environment. Your strategy is to wait a full lunar cycle (28 days) before making major decisions. This allows you to sample all energies. When in the right environment, you experience delightful surprise. Wrong environments lead to disappointment."
+    }
+  },
+  "authorities": {
+    "Emotional": {
+      "center": "Solar Plexus",
+      "interpretation": "Your authority operates on an emotional wave. Never make decisions in the heat of emotion—wait for clarity over time. Sample the highs and lows of your wave before deciding. There is no truth in the now; clarity comes through patience."
+    },
+    "Sacral": {
+      "center": "Sacral",
+      "interpretation": "Your authority speaks through sacral sounds and gut responses. Listen for 'uh-huh' (yes) or 'unh-uh' (no) responses. Your body knows immediately. Trust your gut reactions and physical responses to questions and opportunities."
+    },
+    "Splenic": {
+      "center": "Spleen",
+      "interpretation": "Your authority speaks in spontaneous, in-the-moment knowing. The splenic voice is quiet and doesn't repeat—it speaks once. Trust your instinctive, intuitive hits about safety, health, and timing. It's primal wisdom."
+    },
+    "Ego": {
+      "center": "Heart",
+      "interpretation": "Your authority operates through willpower and making promises. Ask yourself: 'Do I have the will for this? Is my heart in it?' Only commit to what you truly have the will to follow through on."
+    },
+    "Self-Projected": {
+      "center": "Self",
+      "interpretation": "Your authority speaks through your voice and identity. Talk things out with trusted others (not for their opinion, but to hear yourself). Listen to what you say and how you say it. Your truth is revealed in your own words."
+    },
+    "Mental/Outer": {
+      "center": null,
+      "interpretation": "With no inner authority, you rely on your environment and trusted sounding boards. Discuss decisions with others you trust (not for their advice, but to hear yourself). Make decisions in environments that feel correct. Time and the right setting are essential."
+    }
+  },
+  "profiles": {
+    "1/3": {"name": "Investigator/Martyr", "interpretation": "You need a solid foundation of knowledge (1) and learn through trial and error (3). Research deeply, then experiment. Embrace mistakes as discoveries."},
+    "1/4": {"name": "Investigator/Opportunist", "interpretation": "You need deep knowledge (1) and share it through your network (4). Build expertise, then wait for the right people to share it with."},
+    "2/4": {"name": "Hermit/Opportunist", "interpretation": "You have natural talents that emerge when called (2) and connect through relationships (4). Trust being alone until recognized by your network."},
+    "2/5": {"name": "Hermit/Heretic", "interpretation": "You have natural gifts that need solitude (2) and are projected upon to solve problems (5). Balance retreat with practical service."},
+    "3/5": {"name": "Martyr/Heretic", "interpretation": "You learn through experience (3) and are seen as someone who can fix things (5). Your discoveries from trial and error become solutions for others."},
+    "3/6": {"name": "Martyr/Role Model", "interpretation": "You learn through experience (3) and eventually become a wise example (6). Early chaos transforms into mature wisdom over time."},
+    "4/6": {"name": "Opportunist/Role Model", "interpretation": "You influence through your network (4) and grow into a role model (6). Build relationships while maturing into embodied wisdom."},
+    "4/1": {"name": "Opportunist/Investigator", "interpretation": "You connect through relationships (4) built on deep knowledge (1). Your network values your expertise and foundation."},
+    "5/1": {"name": "Heretic/Investigator", "interpretation": "Others project solutions onto you (5), requiring deep preparation (1). Research thoroughly before engaging with others' expectations."},
+    "5/2": {"name": "Heretic/Hermit", "interpretation": "Others see you as a problem-solver (5), but you need retreat (2). Balance being called to help with honoring your need for solitude."},
+    "6/2": {"name": "Role Model/Hermit", "interpretation": "You're here to become a living example (6) with natural gifts (2). Three life phases: experimentation, reflection, then embodied wisdom."},
+    "6/3": {"name": "Role Model/Martyr", "interpretation": "You're here to become wise (6) through deep experimentation (3). Early life chaos is essential preparation for later role model energy."}
+  },
+  "centers": {
+    "Head": {"defined": "Consistent mental pressure and inspiration. Fixed way of being inspired.", "undefined": "Open to others' questions and inspiration. Variable mental pressure."},
+    "Ajna": {"defined": "Fixed way of processing and conceptualizing. Reliable mental patterns.", "undefined": "Flexible thinking, can see multiple perspectives. May struggle with certainty."},
+    "Throat": {"defined": "Consistent voice and manifestation style. Reliable expression.", "undefined": "Variable voice and expression. Attention-seeking possible."},
+    "Self": {"defined": "Fixed sense of identity and direction. Knows who you are.", "undefined": "Flexible identity, searching for self. Can lose yourself in others."},
+    "Sacral": {"defined": "Sustainable life force and work capacity. Generator energy.", "undefined": "Borrowed energy, needs rest. Can overwork by amplifying others' energy."},
+    "Root": {"defined": "Consistent pressure and stress management. Fixed adrenaline.", "undefined": "Variable stress response. Can feel rushed or pressured by others."},
+    "Spleen": {"defined": "Reliable instincts and immune system. Consistent intuition.", "undefined": "Variable health awareness. May hold onto what's not healthy."},
+    "Solar Plexus": {"defined": "Emotional authority and wave. Creates emotional atmosphere.", "undefined": "Amplifies others' emotions. Can avoid confrontation."},
+    "Heart": {"defined": "Consistent willpower and value. Can make and keep promises.", "undefined": "Variable willpower. Should not make promises. Proves worth through action."}
+  }
+}

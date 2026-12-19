@@ -1,0 +1,104 @@
+{
+  "count": 9,
+  "grahas": [
+    {
+      "sanskrit": "Surya",
+      "english": "Sun",
+      "type": "Luminary",
+      "classical_nature": "Malefic",
+      "own_signs": ["Leo"],
+      "exaltation": "Aries",
+      "debilitation": "Libra",
+      "karaka": "Soul, father, authority, vitality, health",
+      "interpretation": "The Atmakaraka, soul indicator. Represents ego, self-expression, and life force. Strong Sun gives leadership, confidence, and recognition. Weak Sun challenges identity and vitality."
+    },
+    {
+      "sanskrit": "Chandra",
+      "english": "Moon",
+      "type": "Luminary",
+      "classical_nature": "Benefic (waxing) / Malefic (waning)",
+      "own_signs": ["Cancer"],
+      "exaltation": "Taurus",
+      "debilitation": "Scorpio",
+      "karaka": "Mind, emotions, mother, nourishment",
+      "interpretation": "The Manas, governing mind and emotions. Determines emotional nature and mental peace. Strong Moon gives contentment and intuition. Weak Moon brings anxiety and emotional instability."
+    },
+    {
+      "sanskrit": "Mangala",
+      "english": "Mars",
+      "type": "Planet",
+      "classical_nature": "Malefic",
+      "own_signs": ["Aries", "Scorpio"],
+      "exaltation": "Capricorn",
+      "debilitation": "Cancer",
+      "karaka": "Energy, courage, siblings, land, drive",
+      "interpretation": "The warrior planet of action and energy. Governs courage, conflict, and ambition. Strong Mars gives determination and physical vitality. Weak Mars creates passivity or misdirected aggression."
+    },
+    {
+      "sanskrit": "Budha",
+      "english": "Mercury",
+      "type": "Planet",
+      "classical_nature": "Benefic (by association)",
+      "own_signs": ["Gemini", "Virgo"],
+      "exaltation": "Virgo",
+      "debilitation": "Pisces",
+      "karaka": "Intellect, speech, communication, commerce",
+      "interpretation": "The messenger of intelligence and speech. Governs learning, analysis, and trade. Strong Mercury gives sharp wit and communication skills. Weak Mercury challenges focus and clear expression."
+    },
+    {
+      "sanskrit": "Guru",
+      "english": "Jupiter",
+      "type": "Planet",
+      "classical_nature": "Benefic",
+      "own_signs": ["Sagittarius", "Pisces"],
+      "exaltation": "Cancer",
+      "debilitation": "Capricorn",
+      "karaka": "Wisdom, wealth, children, dharma, teachers",
+      "interpretation": "The great benefic of wisdom and expansion. Governs fortune, faith, and higher learning. Strong Jupiter brings grace, optimism, and prosperity. Weak Jupiter limits growth and spiritual connection."
+    },
+    {
+      "sanskrit": "Shukra",
+      "english": "Venus",
+      "type": "Planet",
+      "classical_nature": "Benefic",
+      "own_signs": ["Taurus", "Libra"],
+      "exaltation": "Pisces",
+      "debilitation": "Virgo",
+      "karaka": "Love, marriage, comforts, arts, vehicles",
+      "interpretation": "The planet of beauty, love, and pleasure. Governs relationships, arts, and material comforts. Strong Venus attracts harmony and refined pleasures. Weak Venus creates relationship difficulties and lack of enjoyment."
+    },
+    {
+      "sanskrit": "Shani",
+      "english": "Saturn",
+      "type": "Planet",
+      "classical_nature": "Malefic",
+      "own_signs": ["Capricorn", "Aquarius"],
+      "exaltation": "Libra",
+      "debilitation": "Aries",
+      "karaka": "Discipline, longevity, karma, delay, labour",
+      "interpretation": "The taskmaster of karma and time. Governs discipline, responsibility, and life lessons. Strong Saturn brings structure and endurance. Weak Saturn creates obstacles, delays, and chronic difficulties."
+    },
+    {
+      "sanskrit": "Rahu",
+      "english": "Rahu (North Node)",
+      "type": "Shadow node",
+      "classical_nature": "Malefic",
+      "own_signs": [],
+      "exaltation": "Taurus",
+      "debilitation": "Scorpio",
+      "karaka": "Desire, ambition, foreign, obsession",
+      "interpretation": "The shadow planet of worldly desire. Represents unfulfilled karmic appetites and material obsession. Strong Rahu drives innovation and unconventional success. Afflicted Rahu creates confusion, addiction, and illusion."
+    },
+    {
+      "sanskrit": "Ketu",
+      "english": "Ketu (South Node)",
+      "type": "Shadow node",
+      "classical_nature": "Malefic",
+      "own_signs": [],
+      "exaltation": "Scorpio",
+      "debilitation": "Taurus",
+      "karaka": "Detachment, moksha, past karma, spirituality",
+      "interpretation": "The shadow planet of liberation. Represents past-life mastery and spiritual detachment. Strong Ketu gives intuition and mystical insight. Afflicted Ketu creates aimlessness and ungrounded spirituality."
+    }
+  ]
+}

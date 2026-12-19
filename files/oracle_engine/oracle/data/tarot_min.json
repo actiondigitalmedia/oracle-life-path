@@ -1,0 +1,14 @@
+[
+  {"name": "The Fool", "upright": "new beginnings, leap of faith, openness", "reversed": "recklessness, hesitation, fear of the unknown"},
+  {"name": "The Magician", "upright": "manifestation, focused will, resourcefulness", "reversed": "scattered energy, manipulation, untapped talent"},
+  {"name": "The High Priestess", "upright": "intuition, inner knowing, the unconscious", "reversed": "secrets withheld, disconnection from intuition"},
+  {"name": "The Empress", "upright": "abundance, nurturing, creative fertility", "reversed": "creative block, dependence, neglect of self"},
+  {"name": "The Emperor", "upright": "structure, authority, grounded leadership", "reversed": "rigidity, control, loss of footing"},
+  {"name": "The Hierophant", "upright": "tradition, mentorship, shared meaning", "reversed": "questioning dogma, finding your own path"},
+  {"name": "The Lovers", "upright": "union, alignment of values, meaningful choice", "reversed": "disharmony, misalignment, avoided decision"},
+  {"name": "The Star", "upright": "hope, renewal, quiet faith after hardship", "reversed": "discouragement, disconnection from purpose"},
+  {"name": "The Moon", "upright": "intuition, dreams, navigating uncertainty", "reversed": "clarity emerging, fears released"},
+  {"name": "The Sun", "upright": "vitality, joy, clear success", "reversed": "temporary clouding, delayed warmth"},
+  {"name": "The World", "upright": "completion, integration, wholeness", "reversed": "near-finish, loose ends, almost there"},
+  {"name": "Wheel of Fortune", "upright": "cycles, turning point, momentum", "reversed": "resistance to change, a downturn passing"}
+]

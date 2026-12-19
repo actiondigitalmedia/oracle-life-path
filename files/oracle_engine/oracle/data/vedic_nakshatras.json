@@ -1,0 +1,33 @@
+{
+  "count": 27,
+  "ruling_planet_system": "Vimshottari",
+  "nakshatras": [
+    {"n": 1, "name": "Ashwini", "ruling_planet": "Ketu", "deity": "Ashwini Kumaras", "interpretation": "Swift healing and beginnings. Pioneer energy, quick action, medical abilities. The divine physicians bring rapid transformation."},
+    {"n": 2, "name": "Bharani", "ruling_planet": "Venus", "deity": "Yama", "interpretation": "Creative power and restraint. Bearing the weight of creation and destruction. Sensual yet disciplined, understands life-death cycles."},
+    {"n": 3, "name": "Krittika", "ruling_planet": "Sun", "deity": "Agni", "interpretation": "Purifying fire and sharp discernment. Cuts through illusion, critical mind. Leadership through burning away what's false."},
+    {"n": 4, "name": "Rohini", "ruling_planet": "Moon", "deity": "Brahma", "interpretation": "Fertile creativity and growth. Most auspicious for material manifestation. Beauty, abundance, artistic expression, sensual pleasure."},
+    {"n": 5, "name": "Mrigashira", "ruling_planet": "Mars", "deity": "Soma", "interpretation": "Searching and seeking. The deer's head represents gentle pursuit. Curious, investigative, always questing for fulfillment."},
+    {"n": 6, "name": "Ardra", "ruling_planet": "Rahu", "deity": "Rudra", "interpretation": "Storm and transformation. Tears that cleanse and renew. Intellectual power, research ability, emotional intensity."},
+    {"n": 7, "name": "Punarvasu", "ruling_planet": "Jupiter", "deity": "Aditi", "interpretation": "Return and renewal. Bouncing back from adversity. Optimistic, nurturing, ability to restore what was lost."},
+    {"n": 8, "name": "Pushya", "ruling_planet": "Saturn", "deity": "Brihaspati", "interpretation": "Nourishment and spiritual growth. Most auspicious for spiritual pursuits. Caring, wise counsel, protective of others."},
+    {"n": 9, "name": "Ashlesha", "ruling_planet": "Mercury", "deity": "Nagas", "interpretation": "Serpent wisdom and hypnotic power. Kundalini energy, mystical insight. Intense, penetrating, psychologically astute."},
+    {"n": 10, "name": "Magha", "ruling_planet": "Ketu", "deity": "Pitris", "interpretation": "Ancestral power and royal dignity. Connection to lineage and tradition. Leadership, authority, honoring the past."},
+    {"n": 11, "name": "Purva Phalguni", "ruling_planet": "Venus", "deity": "Bhaga", "interpretation": "Enjoyment and creative expression. Celebration, romance, artistic gifts. Generous, pleasure-seeking, lucky in love."},
+    {"n": 12, "name": "Uttara Phalguni", "ruling_planet": "Sun", "deity": "Aryaman", "interpretation": "Patronage and contracts. Honorable agreements, friendship bonds. Helpful, charitable, skilled in partnerships."},
+    {"n": 13, "name": "Hasta", "ruling_planet": "Moon", "deity": "Savitar", "interpretation": "Skillful hands and manifestation. Craftsmanship, dexterity, practical magic. Clever, resourceful, healing touch."},
+    {"n": 14, "name": "Chitra", "ruling_planet": "Mars", "deity": "Tvashtar", "interpretation": "Brilliant creativity and design. The celestial architect's star. Artistic vision, elegant form, charismatic presence."},
+    {"n": 15, "name": "Swati", "ruling_planet": "Rahu", "deity": "Vayu", "interpretation": "Independence and movement. The wind that bends but doesn't break. Flexible, diplomatic, self-reliant growth."},
+    {"n": 16, "name": "Vishakha", "ruling_planet": "Jupiter", "deity": "Indra-Agni", "interpretation": "Determination and single-pointed focus. Achievement through persistence. Ambitious, competitive, goal-oriented success."},
+    {"n": 17, "name": "Anuradha", "ruling_planet": "Saturn", "deity": "Mitra", "interpretation": "Devoted friendship and cooperation. Success through alliances. Loyal, organized, ability to work with others."},
+    {"n": 18, "name": "Jyeshtha", "ruling_planet": "Mercury", "deity": "Indra", "interpretation": "Senior authority and protective power. Leadership, responsibility, defending the vulnerable. Proud, resourceful, eldest energy."},
+    {"n": 19, "name": "Mula", "ruling_planet": "Ketu", "deity": "Nirriti", "interpretation": "Root destruction and liberation. Uprooting to find truth. Investigative, philosophical, spiritual seeking through crisis."},
+    {"n": 20, "name": "Purva Ashadha", "ruling_planet": "Venus", "deity": "Apas", "interpretation": "Invincible waters of purification. Early victory, persuasive power. Influential, proud, unstoppable momentum."},
+    {"n": 21, "name": "Uttara Ashadha", "ruling_planet": "Sun", "deity": "Vishvedevas", "interpretation": "Final victory and universal values. Leadership that serves all. Righteous, principled, ultimate achievement."},
+    {"n": 22, "name": "Shravana", "ruling_planet": "Moon", "deity": "Vishnu", "interpretation": "Divine listening and learning. Knowledge through reception. Connected, studious, preservation of wisdom."},
+    {"n": 23, "name": "Dhanishta", "ruling_planet": "Mars", "deity": "Vasus", "interpretation": "Wealth and musical rhythm. Prosperity, fame, artistic excellence. Generous, ambitious, skilled in timing."},
+    {"n": 24, "name": "Shatabhisha", "ruling_planet": "Rahu", "deity": "Varuna", "interpretation": "Hundred healers and cosmic waters. Solitary healing, mystical knowledge. Independent, secretive, profound insight."},
+    {"n": 25, "name": "Purva Bhadrapada", "ruling_planet": "Jupiter", "deity": "Aja Ekapada", "interpretation": "Fiery transformation and asceticism. Intense spiritual practice. Passionate, purifying, radical change."},
+    {"n": 26, "name": "Uttara Bhadrapada", "ruling_planet": "Saturn", "deity": "Ahir Budhnya", "interpretation": "Deep wisdom of the cosmic serpent. Kundalini mastery, profound depth. Controlled, mystical, hidden power."},
+    {"n": 27, "name": "Revati", "ruling_planet": "Mercury", "deity": "Pushan", "interpretation": "Safe journey and nourishment. The final nakshatra of completion. Protective, guiding, compassionate travel."}
+  ]
+}

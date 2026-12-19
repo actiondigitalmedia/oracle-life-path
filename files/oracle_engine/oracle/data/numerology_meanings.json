@@ -1,0 +1,92 @@
+{
+  "life_path": {
+    "1": {
+      "name": "The Leader",
+      "keywords": ["independence", "originality", "ambition", "initiative"],
+      "interpretation": "You are a natural-born leader with strong individuality. Your life path is about developing independence, pioneering new directions, and learning to stand on your own. You have innovative ideas and the courage to pursue them. The challenge is balancing self-assertion with cooperation."
+    },
+    "2": {
+      "name": "The Diplomat",
+      "keywords": ["cooperation", "sensitivity", "harmony", "partnership"],
+      "interpretation": "You are a natural peacemaker with deep sensitivity to others. Your life path is about developing cooperation, diplomacy, and the art of partnership. You excel at supporting others and creating harmony. The challenge is honoring your own needs while serving others."
+    },
+    "3": {
+      "name": "The Creative",
+      "keywords": ["expression", "creativity", "joy", "communication"],
+      "interpretation": "You are a natural artist with gifts of self-expression. Your life path is about developing creativity, communication, and spreading joy. You inspire others through words, art, or performance. The challenge is focusing your talents and avoiding scattered energy."
+    },
+    "4": {
+      "name": "The Builder",
+      "keywords": ["stability", "hard work", "discipline", "foundation"],
+      "interpretation": "You are a natural builder with practical intelligence. Your life path is about creating solid foundations through hard work and discipline. You bring order to chaos and build things that last. The challenge is avoiding rigidity and embracing necessary change."
+    },
+    "5": {
+      "name": "The Freedom Seeker",
+      "keywords": ["freedom", "adventure", "change", "versatility"],
+      "interpretation": "You are a natural adventurer with a love of freedom. Your life path is about experiencing life fully through variety and change. You adapt easily and inspire others to embrace new experiences. The challenge is developing focus and commitment amid constant change."
+    },
+    "6": {
+      "name": "The Nurturer",
+      "keywords": ["responsibility", "love", "service", "family"],
+      "interpretation": "You are a natural caretaker with a strong sense of responsibility. Your life path is about developing love, service, and creating harmony in home and community. You heal others through your presence. The challenge is avoiding martyrdom and over-giving."
+    },
+    "7": {
+      "name": "The Seeker",
+      "keywords": ["wisdom", "spirituality", "analysis", "introspection"],
+      "interpretation": "You are a natural philosopher with a deep inner life. Your life path is about developing wisdom through study, meditation, and introspection. You seek truth beneath the surface. The challenge is balancing solitude with connection and trusting intuition over analysis."
+    },
+    "8": {
+      "name": "The Achiever",
+      "keywords": ["abundance", "power", "success", "karma"],
+      "interpretation": "You are a natural executive with material mastery. Your life path is about developing abundance, leadership, and understanding the laws of cause and effect. You have the potential for significant worldly success. The challenge is using power ethically and avoiding materialism."
+    },
+    "9": {
+      "name": "The Humanitarian",
+      "keywords": ["compassion", "wisdom", "completion", "universal love"],
+      "interpretation": "You are a natural humanitarian with universal perspective. Your life path is about developing compassion, wisdom, and service to the greater good. You are meant to give back and inspire others. The challenge is releasing attachments and embracing endings as completions."
+    },
+    "11": {
+      "name": "The Intuitive (Master Number)",
+      "keywords": ["inspiration", "intuition", "spiritual messenger", "illumination"],
+      "interpretation": "You carry the master vibration of spiritual inspiration. Your life path is about channeling higher wisdom and inspiring others through your intuitive gifts. You are a spiritual messenger with visionary potential. The challenge is managing sensitivity and grounding your visions into reality."
+    },
+    "22": {
+      "name": "The Master Builder (Master Number)",
+      "keywords": ["master builder", "vision", "practical idealism", "legacy"],
+      "interpretation": "You carry the master vibration of the practical visionary. Your life path is about manifesting grand visions into concrete reality. You can build systems and structures that serve humanity. The challenge is not becoming overwhelmed by the scope of your potential."
+    },
+    "33": {
+      "name": "The Master Teacher (Master Number)",
+      "keywords": ["master teacher", "healing", "selfless service", "cosmic parent"],
+      "interpretation": "You carry the master vibration of selfless service and teaching. Your life path is about uplifting humanity through unconditional love and wisdom. You are a master healer and teacher. The challenge is avoiding martyrdom while serving at the highest level."
+    }
+  },
+  "expression": {
+    "1": "Your talents lie in leadership, innovation, and pioneering new paths. You express yourself through independence and original ideas.",
+    "2": "Your talents lie in diplomacy, cooperation, and creating harmony. You express yourself through partnership and emotional intelligence.",
+    "3": "Your talents lie in creativity, communication, and inspiring joy. You express yourself through art, words, and social connection.",
+    "4": "Your talents lie in building, organizing, and creating stability. You express yourself through practical work and systematic approaches.",
+    "5": "Your talents lie in adaptability, communication, and embracing change. You express yourself through versatility and progressive thinking.",
+    "6": "Your talents lie in nurturing, responsibility, and creating beauty. You express yourself through service, family, and artistic sensibility.",
+    "7": "Your talents lie in analysis, research, and spiritual seeking. You express yourself through wisdom, teaching, and introspective insight.",
+    "8": "Your talents lie in business, leadership, and material manifestation. You express yourself through achievement, authority, and practical wisdom.",
+    "9": "Your talents lie in compassion, artistry, and universal understanding. You express yourself through humanitarian service and creative vision.",
+    "11": "Your talents lie in spiritual insight, inspiration, and visionary leadership. You express yourself through channeling higher wisdom.",
+    "22": "Your talents lie in large-scale building and turning dreams into reality. You express yourself through practical manifestation of ideals.",
+    "33": "Your talents lie in healing, teaching, and selfless service. You express yourself through unconditional love and spiritual guidance."
+  },
+  "soul_urge": {
+    "1": "Your soul desires independence, achievement, and being first. You are driven by the need to lead and innovate.",
+    "2": "Your soul desires peace, partnership, and emotional connection. You are driven by the need for harmony and love.",
+    "3": "Your soul desires creative expression and joy. You are driven by the need to communicate and inspire happiness.",
+    "4": "Your soul desires security, order, and accomplishment. You are driven by the need to build something lasting.",
+    "5": "Your soul desires freedom, adventure, and variety. You are driven by the need for experience and sensory engagement.",
+    "6": "Your soul desires love, responsibility, and domestic harmony. You are driven by the need to nurture and create beauty.",
+    "7": "Your soul desires truth, wisdom, and spiritual understanding. You are driven by the need for knowledge and inner peace.",
+    "8": "Your soul desires success, recognition, and material abundance. You are driven by the need for achievement and power.",
+    "9": "Your soul desires universal love and humanitarian service. You are driven by the need to give back and make a difference.",
+    "11": "Your soul desires spiritual illumination and inspiration. You are driven by the need to channel higher wisdom.",
+    "22": "Your soul desires to manifest grand visions. You are driven by the need to build systems that serve humanity.",
+    "33": "Your soul desires to heal and teach at the highest level. You are driven by unconditional love and selfless service."
+  }
+}
